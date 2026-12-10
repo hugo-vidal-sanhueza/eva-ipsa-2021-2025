@@ -116,4 +116,4 @@ Claude (Anthropic, Opus 5.5) supported code design, literature search and consis
 
 ## License
 
-[pending — e.g. MIT for code, CC BY 4.0 for the authors' own data]
+Code: MIT License (see `LICENSE`). Data files obtained from third parties remain subject to the terms of their original sources, listed under *Data availability*.
