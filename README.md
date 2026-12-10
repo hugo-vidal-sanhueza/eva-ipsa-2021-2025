@@ -2,7 +2,7 @@
 
 Replication code for the article *EVA patrimonial y retornos accionarios de las empresas del IPSA, 2021–2025: análisis de asociación* (Semillero de Investigación FAN 2026, Facultad de Administración y Negocios, Universidad Autónoma de Chile, Temuco).
 
-**Authors:** Belén Cabezas, Manuel Gutiérrez, Matías Molina, Hugo Vidal
+**Authors:** Hugo Vidal, Belén Cabezas, Manuel Gutiérrez, Matías Molina
 **Archived version:** [DOI pending]  ·  **Article:** [link pending]
 
 ---
@@ -108,7 +108,7 @@ A single beta for the whole period uses information from after the start of each
 
 ## Citation
 
-> Cabezas, B., Gutiérrez, M., Molina, M., & Vidal, H. (2026). *EVA patrimonial y retornos accionarios de las empresas del IPSA, 2021–2025: análisis de asociación* [Código y datos]. Semillero de Investigación FAN, Universidad Autónoma de Chile. [DOI pending]
+> Vidal, H., Cabezas, B., Gutiérrez, M., & Molina, M. (2026). *EVA patrimonial y retornos accionarios de las empresas del IPSA, 2021–2025: análisis de asociación* [Código y datos]. Semillero de Investigación FAN, Universidad Autónoma de Chile. [DOI pending]
 
 ## Use of AI
 
