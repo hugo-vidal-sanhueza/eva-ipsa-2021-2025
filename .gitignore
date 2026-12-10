@@ -1,0 +1,24 @@
+# Series no redistribuibles (Yahoo, Bolsa de Santiago, Investing.com)
+cache_dividendos/
+cache_ipsa/ipsa_investing_diario.json
+cache_ipsa/ipsa_investing_original.txt
+precios_ipsa_2021_2025.xlsx
+dividendos_bcs_2021_2025.xlsx
+ipsa_2021_2025.xlsx
+betas_2021_2025.xlsx
+
+# Módulo y XBRL trimestrales del otro proyecto
+descargar_trimestrales_cmf.py
+cache_cmf/*03.zip
+cache_cmf/*06.zip
+cache_cmf/*09.zip
+
+# PDFs bancarios (las cifras con su página están en el JSON)
+cache_bancos/*.pdf
+
+# Sistema
+__pycache__/
+*.pyc
+~$*.xlsx
+desktop.ini
+Thumbs.db
